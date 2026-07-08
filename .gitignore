@@ -1,0 +1,33 @@
+# 敏感信息 - 绝对不要提交
+settings.local.json
+settings.json
+*.token
+*.key
+.env
+secrets.json
+
+# 运行时状态
+.money-state.json
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Claude Code 运行时产物
+session-env/
+backups/
+cache/
+file-history/
+sessions/
+shell-snapshots/
+telemetry/
+plans/
+tasks/
+
+# 插件运行时产物（只同步 manifest.json，不同步缓存）
+plugins/cache/
+plugins/marketplaces/
+plugins/data/
+plugin-catalog-cache.json

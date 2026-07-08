@@ -1,0 +1,40 @@
+{
+  "marketplaces": [
+    {
+      "name": "anthropic-agent-skills",
+      "source": "github:anthropics/skills"
+    },
+    {
+      "name": "claude-plugins-official",
+      "source": "github:anthropics/claude-plugins-official"
+    },
+    {
+      "name": "karpathy-skills",
+      "source": "github:forrestchang/andrej-karpathy-skills"
+    },
+    {
+      "name": "superpowers-marketplace",
+      "source": "github:obra/superpowers-marketplace"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "andrej-karpathy-skills@karpathy-skills"
+    },
+    {
+      "id": "claude-api@anthropic-agent-skills"
+    },
+    {
+      "id": "document-skills@anthropic-agent-skills"
+    },
+    {
+      "id": "example-skills@anthropic-agent-skills"
+    },
+    {
+      "id": "superpowers-developing-for-claude-code@superpowers-marketplace"
+    },
+    {
+      "id": "superpowers@superpowers-marketplace"
+    }
+  ]
+}
