@@ -161,4 +161,4 @@ git push
 
 ## 📄 License
 
-MIT
+[MITNC-1.1](LICENSE)
